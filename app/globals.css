@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink text-paper font-body antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+
+  ::selection {
+    @apply bg-cargo/30 text-paper;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FF7A45;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-6 md:px-10;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-cargo;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cargo px-6 py-3.5 text-sm font-semibold uppercase tracking-wide text-ink shadow-lg shadow-cargo/25 transition-all duration-200 hover:-translate-y-0.5 hover:bg-cargo-dark hover:shadow-xl hover:shadow-cargo/30 focus-visible:bg-cargo-dark active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-paper/20 bg-transparent px-6 py-3.5 text-sm font-semibold uppercase tracking-wide text-paper transition-all duration-200 hover:-translate-y-0.5 hover:border-paper hover:bg-paper hover:text-ink;
+  }
+
+  .btn-ghost-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-paper/25 bg-transparent px-6 py-3.5 text-sm font-semibold uppercase tracking-wide text-paper transition-all duration-200 hover:-translate-y-0.5 hover:border-paper hover:bg-paper hover:text-ink;
+  }
+
+  .label-tag {
+    @apply font-mono text-[11px] uppercase tracking-[0.18em] text-steel;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-paper/10 bg-ink-800/60 backdrop-blur-sm;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-cargo via-signal to-route bg-clip-text text-transparent;
+    background-size: 200% auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
