@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Poppins, Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -8,27 +7,6 @@ import AIChatWidget from "@/components/AIChatWidget";
 import RouteProgress from "@/components/RouteProgress";
 import { siteConfig } from "@/lib/site-config";
 import { getLocalBusinessSchema } from "@/lib/schema";
-
-const display = Poppins({
-  subsets: ["latin"],
-  weight: ["600", "700", "800", "900"],
-  variable: "--font-display",
-  display: "swap",
-});
-
-const body = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-body",
-  display: "swap",
-});
-
-const mono = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-mono",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -77,7 +55,7 @@ export default function RootLayout({
   const schema = getLocalBusinessSchema();
 
   return (
-    <html lang="en-GB" className={`${display.variable} ${body.variable} ${mono.variable}`}>
+    <html lang="en-GB">
       <head>
         <script
           type="application/ld+json"

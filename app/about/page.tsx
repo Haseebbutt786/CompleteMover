@@ -76,7 +76,7 @@ export default function AboutPage() {
               {siteConfig.name} started in 2014 as a two-van courier operation running urgent
               documents between City law firms. Clients kept asking us to move bigger things —
               first office equipment, then entire homes. We said yes, and built the same
-              discipline into removals that we'd already proven on courier work: fixed quotes,
+              discipline into removals that we&apos;d already proven on courier work: fixed quotes,
               tracked jobs, and a single point of contact from booking to delivery.
             </p>
             <p className="mt-4 text-base leading-relaxed text-paper/60 md:text-lg">
@@ -105,7 +105,7 @@ export default function AboutPage() {
           <Reveal className="max-w-2xl">
             <p className="eyebrow">What we stand for</p>
             <h2 className="mt-4 font-display text-4xl font-bold text-paper md:text-5xl">
-              Four rules we don't bend on.
+              Four rules we don&apos;t bend on.
             </h2>
           </Reveal>
           <div className="mt-12 grid gap-6 md:grid-cols-2">

@@ -114,8 +114,8 @@ export default function PricingPage() {
               Pricing questions, answered.
             </h2>
             <p className="mt-4 text-sm text-paper/60">
-              Can't find what you need here? Message us on WhatsApp or call the team directly —
-              we'll talk you through a quote in a couple of minutes.
+              Can&apos;t find what you need here? Message us on WhatsApp or call the team directly —
+              we&apos;ll talk you through a quote in a couple of minutes.
             </p>
           </Reveal>
           <Reveal delay={0.1}>

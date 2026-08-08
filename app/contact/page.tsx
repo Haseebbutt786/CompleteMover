@@ -20,10 +20,10 @@ export default function ContactPage() {
           <Reveal>
             <p className="eyebrow">Get in touch</p>
             <h1 className="mt-4 font-display text-5xl font-bold leading-[1.02] text-paper">
-              Let's get it moving.
+              Let&apos;s get it moving.
             </h1>
             <p className="mt-5 text-base leading-relaxed text-paper/60">
-              Fill in the form and we'll confirm a fixed quote within the hour during business
+              Fill in the form and we&apos;ll confirm a fixed quote within the hour during business
               hours. For anything urgent, call or message us on WhatsApp directly.
             </p>
           </Reveal>
@@ -67,7 +67,7 @@ export default function ContactPage() {
         <Reveal delay={0.1} className="rounded-xl border border-paper/10 bg-ink-800 p-8 md:p-10">
           <h2 className="font-display text-2xl font-bold text-paper">Request a quote</h2>
           <p className="mt-2 text-sm text-paper/60">
-            Takes about two minutes. We'll follow up by phone or email with pricing.
+            Takes about two minutes. We&apos;ll follow up by phone or email with pricing.
           </p>
           <div className="mt-8">
             <ContactForm />

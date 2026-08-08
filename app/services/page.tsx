@@ -104,8 +104,8 @@ export default function ServicesPage() {
             </h1>
             <p className="mt-6 text-base leading-relaxed text-paper/60 md:text-lg">
               Whichever service you need, it runs through the same tracked, insured operation —
-              so quality doesn't drop just because the job is small, or scale up in price just
-              because it's large.
+              so quality doesn&apos;t drop just because the job is small, or scale up in price just
+              because it&apos;s large.
             </p>
           </Reveal>
         </div>

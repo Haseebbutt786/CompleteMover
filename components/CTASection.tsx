@@ -20,7 +20,7 @@ export default function CTASection() {
             Get a fixed quote in under ten minutes.
           </h2>
           <p className="mt-4 text-paper/60">
-            Tell us the pickup, the drop-off, and what needs moving. We'll confirm a price
+            Tell us the pickup, the drop-off, and what needs moving. We&apos;ll confirm a price
             and a driver — no call centre, no guesswork.
           </p>
         </Reveal>
