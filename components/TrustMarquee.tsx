@@ -3,7 +3,7 @@ import { ShieldCheck, Clock3, Star, MapPin, Truck, BadgeCheck } from "lucide-rea
 const badges = [
   { icon: ShieldCheck, label: "Fully insured" },
   { icon: MapPin, label: "Live GPS tracking" },
-  { icon: Star, label: "4.9/5 rated" },
+  { icon: Star, label: "48% rated" },
   { icon: Clock3, label: "Same-day availability" },
   { icon: Truck, label: "Own fleet, no subcontractors" },
   { icon: BadgeCheck, label: "Fixed quotes, no surprises" },

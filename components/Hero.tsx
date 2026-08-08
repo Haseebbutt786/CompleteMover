@@ -89,7 +89,7 @@ export default function Hero() {
                   <Star key={i} size={14} fill="currentColor" strokeWidth={0} />
                 ))}
               </div>
-              <span className="text-sm font-semibold">4.9/5 rated</span>
+              <span className="text-sm font-semibold">48% rated</span>
             </div>
             <div className="flex items-center gap-1.5 text-paper/80">
               <Clock3 size={16} className="text-cargo-light" />

@@ -73,7 +73,7 @@ export default function AboutPage() {
               Built by people who were tired of unreliable logistics.
             </h1>
             <p className="mt-6 text-base leading-relaxed text-paper/60 md:text-lg">
-              {siteConfig.name} started in 2014 as a two-van courier operation running urgent
+              {siteConfig.name} started in 2023 as a two-van courier operation running urgent
               documents between City law firms. Clients kept asking us to move bigger things —
               first office equipment, then entire homes. We said yes, and built the same
               discipline into removals that we&apos;d already proven on courier work: fixed quotes,

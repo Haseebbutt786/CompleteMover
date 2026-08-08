@@ -31,10 +31,10 @@ export const siteConfig = {
     linkedin: "https://linkedin.com/company/completemoveservices",
   },
   stats: [
-    { value: "12,600+", label: "Deliveries completed" },
+    { value: "1,249", label: "Deliveries completed" },
     { value: "98%", label: "On-time rate" },
-    { value: "3,400+", label: "Removals handled" },
-    { value: "4.9/5", label: "Average customer rating" },
+    { value: "458", label: "Removals handled" },
+    { value: "48%", label: "Average customer rating" },
   ],
 };
 

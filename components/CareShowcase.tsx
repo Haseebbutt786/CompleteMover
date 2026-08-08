@@ -47,7 +47,7 @@ const smallItems = [
     alt: "A smiling customer happily receiving her delivery at the door",
     icon: Smile,
     title: "Customer satisfaction",
-    description: "4.9/5 average rating — the goal every time is a customer who'd book us again.",
+    description: "48% average rating — the goal every time is a customer who'd book us again.",
   },
 ];
 
